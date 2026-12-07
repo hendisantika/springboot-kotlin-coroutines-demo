@@ -18,6 +18,7 @@ bin/
 
 ### IntelliJ IDEA ###
 .idea
+.openidea
 *.iws
 *.iml
 *.ipr
